@@ -1,5 +1,7 @@
 # RN app template
 
+**Board:** https://github.com/users/Mohamedadelsaleh/projects/2
+
 The starting point for every React Native app on this account: Expo SDK 58, React Native 0.88,
 TypeScript strict, React Navigation, three environments, and a GitHub Actions pipeline that turns
 a push to `main` into an installable APK on a Release.

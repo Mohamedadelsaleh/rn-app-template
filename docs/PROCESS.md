@@ -5,14 +5,18 @@ The history is part of the portfolio. A reviewer should be able to open the repo
 
 ## Board
 
-One GitHub Project per repo, four columns:
+One GitHub Project per repo. The board's URL goes at the top of the repo README so anyone reading the repo lands on it in one tap.
 
-| Column | What sits there |
+GitHub gives a project three status options and no API to rename them, so we map our four columns onto their three. This is the rule, not a fallback:
+
+| Our column | GitHub status |
 |---|---|
-| Backlog | Everything accepted but not scheduled |
-| This week | What the current week's release contains |
-| In review | A pull request is open and the CI check is green |
-| Done | Merged to main and shipped in a release |
+| Backlog | Todo |
+| This week | Todo |
+| In review | In Progress |
+| Done | Done |
+
+Backlog and This week share Todo deliberately: the difference between them is the `week-N` label, and a ticket only carries one when it is scheduled. Nothing else is renamed by hand.
 
 Epics and stories live as issues on the same board. An epic spans weeks; a story is one demoable slice; a ticket is the engineering work under a story.
 
