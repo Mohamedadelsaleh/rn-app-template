@@ -9,6 +9,9 @@
     "android": {
       "package": "com.mohamedadel.rnapp",
       "versionCode": 1
-    }
+    },
+    "plugins": [
+      "./plugins/withAbiSplits"
+    ]
   }
 }
